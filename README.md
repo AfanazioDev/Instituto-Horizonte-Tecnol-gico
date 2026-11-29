@@ -123,7 +123,7 @@ O Instituto Horizonte Tecnológico (IHT) é um portal institucional fictício de
 1. Faça o push do projeto para um repositório público no GitHub.
 2. Vá em **Settings → Pages**.
 3. Em **Source**, selecione a branch `main` (ou `master`) e a pasta `/ (root)`.
-4. Aguarde alguns minutos e acesse: `https://SEU-USUARIO.github.io/NOME-DO-REPO/`.
+4. Aguarde alguns minutos e acesse: `https://afanaziodev.github.io/Instituto-Horizonte-Tecnol-gico/cursos.html`.
 
 ---
 
