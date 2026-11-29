@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+	<meta name="author" content="AfanazioDev">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Horários e Calendário | Instituto Horizonte Tecnológico</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="script.js" defer></script>
+	<link rel="icon" type="img/png" href="img/favicon-instituto-horizonte-tecnológico.png">
+</head>
+<body>
+    <header id="topo">
+        <div class="cabecalho-interno">
+            <a href="index.html" class="logo-link">
+                <img src="img/logo-instituto-horizonte-tecnológico.png" alt="Logotipo do Instituto Horizonte Tecnológico" class="logo-img">
+            </a>
+            <button class="menu-hamburguer" id="menuHamburguer" aria-label="Abrir menu de navegação" aria-expanded="false" aria-controls="navPrincipal">
+                <span></span><span></span><span></span>
+            </button>
+            <nav aria-label="Menu principal" class="nav-principal" id="navPrincipal">
+                <ul class="menu-principal">
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="cursos.html">Cursos</a></li>
+                    <li><a href="disciplinas.html">Disciplinas</a></li>
+                    <li><a href="horarios.html" class="menu-ativo">Horários</a></li>
+                    <li><a href="sobre.html">Sobre</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="bloco-destaque">
+            <span class="etiqueta-hero">Planejamento Acadêmico 2026.2</span>
+            <h1>Quadro de Horários e Calendário Letivo</h1>
+            <p>Acompanhe a distribuição semanal das aulas da Turma TDS 1º Período e as datas importantes do semestre.</p>
+        </section>
+
+        <section id="tabela-turnos" class="caixa-conteudo">
+            <h2>Grade Horária Semanal &mdash; Turma TDS 1º Período (Manhã)</h2>
+            <p>Aulas duplas consecutivas estão mescladas verticalmente (<code>rowspan</code>) e o horário de intervalo está mesclado horizontalmente (<code>colspan</code>).</p>
+
+            <div class="tabela-scroll">
+                <table class="tabela-complexa">
+                    <thead>
+                        <tr>
+                            <th rowspan="2">Horário</th>
+                            <th colspan="5">Dias da Semana &mdash; Técnico em Desenvolvimento de Sistemas (1º Período)</th>
+                        </tr>
+                        <tr>
+                            <th>Segunda-feira</th>
+                            <th>Terça-feira</th>
+                            <th>Quarta-feira</th>
+                            <th>Quinta-feira</th>
+                            <th>Sexta-feira</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="celula-horario" data-label="Horário">07:30 &ndash; 08:20</td>
+                            <td rowspan="2" class="celula-destaque-web" data-label="Segunda-feira">
+                                <strong>Introdução à Programação Web</strong><br>
+                                <a href="disciplinas.html#matriz-tds">Consultar ementa</a><br>
+                                Lab. 01
+                            </td>
+                            <td rowspan="2" data-label="Terça-feira">
+                                <strong>Algoritmos e Lógica</strong><br>
+                                Sala 104
+                            </td>
+                            <td data-label="Quarta-feira">
+                                <strong>Inglês Técnico</strong><br>
+                                Sala 102
+                            </td>
+                            <td rowspan="2" data-label="Quinta-feira">
+                                <strong>Banco de Dados</strong><br>
+                                Lab. 02
+                            </td>
+                            <td rowspan="2" data-label="Sexta-feira">
+                                <strong>Arquitetura de Computadores</strong><br>
+                                Lab. Hardware
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="celula-horario" data-label="Horário">08:20 &ndash; 09:10</td>
+                            <td data-label="Quarta-feira">
+                                <strong>Matemática Aplicada</strong><br>
+                                Sala 102
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="celula-horario" data-label="Horário">09:10 &ndash; 09:30</td>
+                            <td colspan="5" class="celula-intervalo">INTERVALO / CONVIVÊNCIA E LANCHE (20 MINUTOS)</td>
+                        </tr>
+                        <tr>
+                            <td class="celula-horario" data-label="Horário">09:30 &ndash; 10:20</td>
+                            <td rowspan="2" data-label="Segunda-feira">
+                                <strong>Algoritmos e Lógica</strong><br>
+                                Lab. 01
+                            </td>
+                            <td rowspan="2" class="celula-destaque-web" data-label="Terça-feira">
+                                <strong>Introdução à Programação Web</strong><br>
+                                <a href="cursos.html#curso-tds">Detalhes do curso</a><br>
+                                Lab. 01
+                            </td>
+                            <td rowspan="2" data-label="Quarta-feira">
+                                <strong>Fundamentos de Banco de Dados</strong><br>
+                                Lab. 02
+                            </td>
+                            <td data-label="Quinta-feira">
+                                <strong>Inglês Técnico</strong><br>
+                                Sala 104
+                            </td>
+                            <td rowspan="2" class="celula-projeto" data-label="Sexta-feira">
+                                <strong>Prática Orientada / Monitoria</strong><br>
+                                Biblioteca Digital
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="celula-horario" data-label="Horário">10:20 &ndash; 11:10</td>
+                            <td data-label="Quinta-feira">
+                                <strong>Ética e Cidadania</strong><br>
+                                Sala 104
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <hr>
+
+        <section class="caixa-conteudo">
+            <h2>Calendário Acadêmico Oficial &mdash; 2026.2</h2>
+            <table class="tabela-padrao">
+                <thead>
+                    <tr>
+                        <th>Mês</th>
+                        <th>Período / Data</th>
+                        <th>Atividade Acadêmica</th>
+                        <th>Setor Responsável</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td data-label="Mês"><strong>Agosto</strong></td>
+                        <td data-label="Período">03/08/2026</td>
+                        <td data-label="Atividade">Início oficial das aulas do 2º semestre letivo</td>
+                        <td data-label="Setor">Diretoria de Ensino</td>
+                    </tr>
+                    <tr>
+                        <td data-label="Mês"><strong>Setembro</strong></td>
+                        <td data-label="Período">14/09 a 18/09/2026</td>
+                        <td data-label="Atividade">Semana de Tecnologia, Inovação e Hackathons do IHT</td>
+                        <td data-label="Setor">Coordenação de TI</td>
+                    </tr>
+                    <tr>
+                        <td data-label="Mês"><strong>Outubro</strong></td>
+                        <td data-label="Período">05/10 a 09/10/2026</td>
+                        <td data-label="Atividade">Avaliações Parciais (1ª Etapa)</td>
+                        <td data-label="Setor">Corpo Docente</td>
+                    </tr>
+                    <tr>
+                        <td data-label="Mês"><strong>Novembro</strong></td>
+                        <td data-label="Período">23/11 a 29/11/2026</td>
+                        <td data-label="Atividade">Mostra de Projetos Web (HTML5 &amp; CSS3)</td>
+                        <td data-label="Setor">Turma TDS 1º Período</td>
+                    </tr>
+                    <tr>
+                        <td data-label="Mês"><strong>Dezembro</strong></td>
+                        <td data-label="Período">18/12/2026</td>
+                        <td data-label="Atividade">Encerramento do semestre letivo e publicação dos resultados</td>
+                        <td data-label="Setor">Secretaria Acadêmica</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <footer id="rodape">
+        <div class="rodape-interno">
+            <p class="rodape-marca">&copy; 2026 Instituto Horizonte Tecnológico &reg; &mdash; Educação, Ciência &amp; Inovação.</p>
+            <p class="rodape-aluno"><strong>Técnico em Desenvolvimento de Sistemas</strong> | Turma do 1º Período &mdash; Criado por <em>AfanazioDev</em></p>
+            <p><a href="horarios.html" class="voltar-topo">&uarr; Voltar ao topo da página</a></p>
+        </div>
+    </footer>
+	<script src="js/script.js"></script>
+</body>
+</html>

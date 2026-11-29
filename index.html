@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+	<meta name="author" content="AfanazioDev">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Início | Instituto Horizonte Tecnológico</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="script.js" defer></script>
+	<link rel="icon" type="img/png" href="img/favicon-instituto-horizonte-tecnológico.png">
+</head>
+<body>
+    <header id="topo">
+        <div class="cabecalho-interno">
+            <a href="index.html" class="logo-link">
+                <img src="img/logo-instituto-horizonte-tecnológico.png" alt="Logotipo do Instituto Horizonte Tecnológico" class="logo-img">
+            </a>
+            <button class="menu-hamburguer" id="menuHamburguer" aria-label="Abrir menu de navegação" aria-expanded="false" aria-controls="navPrincipal">
+                <span></span><span></span><span></span>
+            </button>
+            <nav aria-label="Menu principal" class="nav-principal" id="navPrincipal">
+                <ul class="menu-principal">
+                    <li><a href="index.html" class="menu-ativo">Início</a></li>
+                    <li><a href="cursos.html">Cursos</a></li>
+                    <li><a href="disciplinas.html">Disciplinas</a></li>
+                    <li><a href="horarios.html">Horários</a></li>
+                    <li><a href="sobre.html">Sobre</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="bloco-destaque">
+            <span class="etiqueta-hero">Processo Seletivo 2026.2 Aberto</span>
+            <h1>Transforme seu Futuro na Tecnologia</h1>
+            <p>Formamos profissionais preparados para os desafios reais da <strong>economia digital</strong>, unindo <em>ensino técnico de excelência</em>, laboratórios de última geração e projetos práticos desde o <u>primeiro período</u>.</p>
+            <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1600&q=80"
+                 alt="Estudantes do Instituto Horizonte Tecnológico em ambiente de estudo" class="imagem-banner">
+        </section>
+
+        <section class="caixa-conteudo caixa-navegacao-rapida">
+            <h2>Navegação Rápida desta Página</h2>
+            <ul class="lista-ancoras">
+                <li><a href="#cursos-destaque">Cursos Técnicos em Destaque</a></li>
+                <li><a href="#etapas-ingresso">Etapas do Processo Seletivo</a></li>
+                <li><a href="#diferenciais">Por que Estudar no IHT?</a></li>
+            </ul>
+        </section>
+
+        <hr>
+
+        <section id="cursos-destaque" class="caixa-conteudo">
+            <h2>Cursos Técnicos em Destaque</h2>
+            <p>Explore nossas principais formações tecnológicas. Clique nas imagens ou nos botões abaixo para acessar diretamente a ficha completa de cada curso:</p>
+
+            <div class="cartao-curso">
+                <span class="selo-curso">Mais Procurado • 1.200h</span>
+                <h3>1. Técnico em Desenvolvimento de Sistemas</h3>
+                <a href="cursos.html#curso-tds">
+                    <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=900&q=80"
+                         alt="Curso Técnico em Desenvolvimento de Sistemas" class="imagem-cartao">
+                </a>
+                <p>Domine lógica de programação, <strong>HTML5, CSS3</strong>, bancos de dados relacionais, engenharia de software e arquitetura de aplicações modernas.<br>
+                <a href="cursos.html#curso-tds" class="botao-link">Explorar Desenvolvimento de Sistemas &rarr;</a></p>
+            </div>
+
+            <div class="cartao-curso">
+                <span class="selo-curso">Infraestrutura &amp; Cloud • 1.200h</span>
+                <h3>2. Técnico em Redes de Computadores</h3>
+                <a href="cursos.html#curso-redes">
+                    <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=900&q=80"
+                         alt="Curso Técnico em Redes de Computadores" class="imagem-cartao">
+                </a>
+                <p>Projete e administre redes corporativas, protocolos TCP/IP, servidores Linux/Windows, roteamento avançado e segurança cibernética.<br>
+                <a href="cursos.html#curso-redes" class="botao-link">Explorar Redes de Computadores &rarr;</a></p>
+            </div>
+
+            <div class="painel-atalhos">
+                <h3>Acesso Direto a Outras Seções do Portal</h3>
+                <ul>
+                    <li><a href="cursos.html#curso-dados">Ficha completa: Técnico em Ciência de Dados e IA</a></li>
+                    <li><a href="cursos.html#curso-web">Ficha completa: Formação Full-Stack Web &amp; Design</a></li>
+                    <li><a href="disciplinas.html#matriz-tds">Consultar Matriz Curricular de Desenvolvimento de Sistemas</a></li>
+                    <li><a href="horarios.html#tabela-turnos">Ver Grade Horária Semanal do 1º Período</a></li>
+                    <li><a href="sobre.html#glossario-academico">Acessar Glossário de Termos Acadêmicos</a></li>
+                </ul>
+            </div>
+        </section>
+
+        <hr>
+
+        <section id="etapas-ingresso" class="caixa-conteudo">
+            <h2>Etapas de Ingresso &mdash; Processo Seletivo 2026</h2>
+            <p>Acompanhe o passo a passo oficial para conquistar sua vaga no Instituto Horizonte Tecnológico:</p>
+            <ol class="lista-ordenada-passos">
+                <li><strong>Inscrição Online:</strong> Preenchimento do cadastro eletrônico no portal do candidato com CPF e histórico escolar.</li>
+                <li><strong>Envio de Documentação:</strong> Upload digital do documento de identidade e comprovante de escolaridade do Ensino Médio.</li>
+                <li><strong>Avaliação Diagnóstica:</strong> Prova objetiva de Língua Portuguesa, Matemática e Raciocínio Lógico.</li>
+                <li><strong>Divulgação do Resultado:</strong> Publicação da lista oficial de aprovados e convocação em primeira chamada.</li>
+                <li><strong>Matrícula Institucional:</strong> Confirmação na secretaria acadêmica e entrega dos documentos originais.</li>
+                <li><strong>Aula Inaugural:</strong> Recepção dos calouros, tour pelos laboratórios e entrega do cronograma letivo.</li>
+            </ol>
+        </section>
+
+        <hr>
+
+        <section id="diferenciais" class="caixa-conteudo">
+            <h2>Por que Estudar no IHT?</h2>
+            <p>Nossa metodologia conecta teoria e prática para acelerar sua entrada no mercado de tecnologia:</p>
+            <ul class="lista-icone-personalizado">
+                <li>Laboratórios equipados com estações de trabalho de alto desempenho e fibra óptica dedicada.</li>
+                <li>Corpo docente formado por mestres e especialistas atuantes no mercado de TI.</li>
+                <li>Programa de estágio supervisionado e parcerias com empresas de tecnologia do Piauí.</li>
+                <li>Biblioteca física e digital com acervo técnico atualizado.</li>
+                <li>Certificação intermediária ao concluir cada módulo profissionalizante.</li>
+            </ul>
+            <img src="img/selo-mec-de-excelência-5.0.png" alt="Selo de Excelência MEC Nota 5.0" class="imagem-selo">
+        </section>
+    </main>
+
+    <footer id="rodape">
+        <div class="rodape-interno">
+            <p class="rodape-marca">&copy; 2026 Instituto Horizonte Tecnológico &reg; &mdash; Educação, Ciência &amp; Inovação.</p>
+            <p class="rodape-aluno"><strong>Técnico em Desenvolvimento de Sistemas</strong> | Turma do 1º Período &mdash; Criado por <em>AfanazioDev</em></p>
+            <p><a href="index.html" class="voltar-topo">&uarr; Voltar ao topo da página</a></p>
+        </div>
+    </footer>
+	<script src="js/script.js"></script>
+</body>
+</html>

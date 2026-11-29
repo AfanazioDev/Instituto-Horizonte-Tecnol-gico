@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+	<meta name="author" content="AfanazioDev">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Disciplinas e Ementas | Instituto Horizonte Tecnológico</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="script.js" defer></script>
+	<link rel="icon" type="img/png" href="img/favicon-instituto-horizonte-tecnológico.png">
+</head>
+<body>
+    <header id="topo">
+        <div class="cabecalho-interno">
+            <a href="index.html" class="logo-link">
+                <img src="img/logo-instituto-horizonte-tecnológico.png" alt="Logotipo do Instituto Horizonte Tecnológico" class="logo-img">
+            </a>
+            <button class="menu-hamburguer" id="menuHamburguer" aria-label="Abrir menu de navegação" aria-expanded="false" aria-controls="navPrincipal">
+                <span></span><span></span><span></span>
+            </button>
+            <nav aria-label="Menu principal" class="nav-principal" id="navPrincipal">
+                <ul class="menu-principal">
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="cursos.html">Cursos</a></li>
+                    <li><a href="disciplinas.html" class="menu-ativo">Disciplinas</a></li>
+                    <li><a href="horarios.html">Horários</a></li>
+                    <li><a href="sobre.html">Sobre</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="bloco-destaque">
+            <span class="etiqueta-hero">Organização Pedagógica</span>
+            <h1>Disciplinas e Matrizes Curriculares</h1>
+            <p>Visualize a estrutura curricular completa dividida por cursos e períodos letivos, além das ementas detalhadas do 1º Período.</p>
+        </section>
+
+        <section class="caixa-conteudo">
+            <h2>Matrizes Curriculares por Curso e Período</h2>
+            <p>Estrutura hierárquica organizada por formação, período letivo e componentes curriculares:</p>
+            <ul class="lista-aninhada">
+                <li id="matriz-tds"><strong>Técnico em Desenvolvimento de Sistemas</strong>
+                    <ul>
+                        <li><em>1º Período &mdash; Núcleo Fundamental</em>
+                            <ul>
+                                <li>Introdução à Programação Web (HTML5 e CSS3) &mdash; 80h</li>
+                                <li>Algoritmos e Lógica de Programação &mdash; 100h</li>
+                                <li>Arquitetura de Computadores e Sistemas Operacionais &mdash; 80h</li>
+                                <li>Fundamentos de Banco de Dados &mdash; 80h</li>
+                                <li>Inglês Técnico para Computação &mdash; 60h</li>
+                            </ul>
+                        </li>
+                        <li><em>2º Período &mdash; Desenvolvimento Aplicado</em>
+                            <ul>
+                                <li>Programação Orientada a Objetos &mdash; 100h</li>
+                                <li>Engenharia de Software e Modelagem UML &mdash; 80h</li>
+                                <li>Desenvolvimento Back-End e APIs &mdash; 100h</li>
+                            </ul>
+                        </li>
+                    </ul>
+                </li>
+                <li id="matriz-redes"><strong>Técnico em Redes de Computadores</strong>
+                    <ul>
+                        <li><em>1º Período &mdash; Conectividade e Protocolos</em>
+                            <ul>
+                                <li>Arquitetura de Redes e Modelo OSI / TCP-IP &mdash; 100h</li>
+                                <li>Cabeamento Estruturado e Meios Físicos &mdash; 80h</li>
+                                <li>Administração de Sistemas Linux &mdash; 80h</li>
+                            </ul>
+                        </li>
+                    </ul>
+                </li>
+                <li id="matriz-dados"><strong>Técnico em Ciência de Dados e IA</strong>
+                    <ul>
+                        <li><em>1º Período &mdash; Fundamentos Analíticos</em>
+                            <ul>
+                                <li>Estatística Aplicada à Computação &mdash; 80h</li>
+                                <li>Modelagem de Dados e SQL Avançado &mdash; 100h</li>
+                            </ul>
+                        </li>
+                    </ul>
+                </li>
+                <li id="matriz-web"><strong>Formação Full-Stack Web &amp; Design</strong>
+                    <ul>
+                        <li><em>Módulo Integrado &mdash; Interfaces e Padrões</em>
+                            <ul>
+                                <li>Padrões Web W3C, Semântica HTML5 e Estilização CSS3 &mdash; 100h</li>
+                                <li>Design de Interfaces, Tipografia e Acessibilidade Digital &mdash; 80h</li>
+                            </ul>
+                        </li>
+                    </ul>
+                </li>
+            </ul>
+        </section>
+
+        <hr>
+
+        <section class="caixa-conteudo">
+            <h2>Top 5 Componentes com Maior Carga Horária Prática</h2>
+            <p>Classificação ordenada em contagem regressiva (<code>reversed</code> e <code>start="5"</code>):</p>
+            <ol reversed start="5" class="lista-ranking">
+                <li><strong>Projeto Integrador Final</strong> &mdash; 120 horas de desenvolvimento supervisionado em laboratório.</li>
+                <li><strong>Algoritmos e Lógica de Programação</strong> &mdash; 100 horas de resolução de problemas computacionais.</li>
+                <li><strong>Programação Orientada a Objetos</strong> &mdash; 100 horas de modelagem e construção de software.</li>
+                <li><strong>Introdução à Programação Web (HTML5 &amp; CSS3)</strong> &mdash; 80 horas de criação de sites semânticos.</li>
+                <li><strong>Fundamentos de Banco de Dados</strong> &mdash; 80 horas de modelagem relacional e consultas SQL.</li>
+            </ol>
+        </section>
+
+        <hr>
+
+        <section class="caixa-conteudo">
+            <h2>Ementário do 1º Período &mdash; Desenvolvimento de Sistemas</h2>
+            <table class="tabela-padrao">
+                <thead>
+                    <tr>
+                        <th>Código</th>
+                        <th>Componente Curricular</th>
+                        <th>Carga Horária</th>
+                        <th>Ementa Oficial</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td data-label="Código"><strong>TDS-101</strong></td>
+                        <td data-label="Componente"><strong>Introdução à Programação Web</strong></td>
+                        <td data-label="Carga Horária">80h</td>
+                        <td data-label="Ementa">Estruturação semântica com HTML5, estilização com CSS3, tipografia, listas, tabelas e publicação no GitHub Pages.</td>
+                    </tr>
+                    <tr>
+                        <td data-label="Código"><strong>TDS-102</strong></td>
+                        <td data-label="Componente"><strong>Algoritmos e Lógica</strong></td>
+                        <td data-label="Carga Horária">100h</td>
+                        <td data-label="Ementa">Tipos de dados, estruturas condicionais, laços de repetição, vetores, matrizes e modularização.</td>
+                    </tr>
+                    <tr>
+                        <td data-label="Código"><strong>TDS-103</strong></td>
+                        <td data-label="Componente"><strong>Fundamentos de Banco de Dados</strong></td>
+                        <td data-label="Carga Horária">80h</td>
+                        <td data-label="Ementa">Modelo Entidade-Relacionamento (MER), normalização de dados e linguagem SQL básica.</td>
+                    </tr>
+                    <tr>
+                        <td data-label="Código"><strong>TDS-104</strong></td>
+                        <td data-label="Componente"><strong>Arquitetura de Computadores</strong></td>
+                        <td data-label="Carga Horária">80h</td>
+                        <td data-label="Ementa">Organização interna de hardware, sistemas de numeração, memória e administração de sistemas operacionais.</td>
+                    </tr>
+                    <tr>
+                        <td data-label="Código"><strong>TDS-105</strong></td>
+                        <td data-label="Componente"><strong>Inglês Técnico para Computação</strong></td>
+                        <td data-label="Carga Horária">60h</td>
+                        <td data-label="Ementa">Leitura instrumental, interpretação de documentações oficiais e vocabulário técnico de TI.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <footer id="rodape">
+        <div class="rodape-interno">
+            <p class="rodape-marca">&copy; 2026 Instituto Horizonte Tecnológico &reg; &mdash; Educação, Ciência &amp; Inovação.</p>
+            <p class="rodape-aluno"><strong>Técnico em Desenvolvimento de Sistemas</strong> | Turma do 1º Período &mdash; Criado por <em>AfanazioDev</em></p>
+            <p><a href="disciplinas.html" class="voltar-topo">&uarr; Voltar ao topo da página</a></p>
+        </div>
+    </footer>
+	<script src="js/script.js"></script>
+</body>
+</html>
