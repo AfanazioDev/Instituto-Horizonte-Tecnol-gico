@@ -1,8 +1,3 @@
-/* ==========================================================================
-   INSTITUTO HORIZONTE TECNOLÓGICO — script.js
-   Menu hambúrguer responsivo com acessibilidade
-   ========================================================================== */
-
 (function () {
     'use strict';
 
